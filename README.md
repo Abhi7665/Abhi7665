@@ -1,24 +1,133 @@
+# 👋 Hi, I'm Abhishek Choudhary
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/itz_abhi_choudhary_rj10) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abhishek-choudhary-5b27022a5) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abhichoudhary7665@gmail.com) 
+### 🎓 ECE Undergraduate | Aspiring VLSI Engineer | RTL Design & FPGA Enthusiast
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Octave](https://img.shields.io/badge/OCTAVE-darkblue?style=for-the-badge&logo=octave&logoColor=fcd683) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Abhi7665&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Abhi7665&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Abhi7665&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+I'm an Electronics and Communication Engineering undergraduate at **IIIT Manipur**, passionate about **VLSI Design, Digital System Design, RTL Development, FPGA Architecture, and Hardware Verification**.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Abhi7665&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+I enjoy designing and verifying digital systems using Verilog HDL, implementing hardware accelerators, and exploring the intersection of hardware and software.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Abhi7665&limit=5&theme=dark&combine_all_yearly_contributions=true)
+Currently exploring **RTL Design, FPGA-based Hardware Acceleration, AXI Protocols, and Digital VLSI Design**.
 
 ---
-[![](https://komarev.com/ghpvc/?username=Abhi7665&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## ⚡ Technical Skills
+
+### 🔹 VLSI & Digital Hardware Design
+
+![Verilog](https://img.shields.io/badge/Verilog_HDL-007ACC?style=for-the-badge)
+![RTL Design](https://img.shields.io/badge/RTL_Design-6A1B9A?style=for-the-badge)
+![Digital Design](https://img.shields.io/badge/Digital_Design-1565C0?style=for-the-badge)
+![CMOS](https://img.shields.io/badge/CMOS_Fundamentals-00897B?style=for-the-badge)
+![FPGA](https://img.shields.io/badge/FPGA_Design-FF8F00?style=for-the-badge)
+![AXI](https://img.shields.io/badge/AXI4--Lite-3949AB?style=for-the-badge)
+![STA](https://img.shields.io/badge/Static_Timing_Analysis-4527A0?style=for-the-badge)
+![Verification](https://img.shields.io/badge/Functional_Verification-2E7D32?style=for-the-badge)
+
+### 🔹 EDA Tools & Hardware Platforms
+
+![Vivado](https://img.shields.io/badge/Xilinx_Vivado-E01F27?style=for-the-badge&logo=amd&logoColor=white)
+![Vitis](https://img.shields.io/badge/Vitis_HLS-CC0000?style=for-the-badge)
+![Cadence](https://img.shields.io/badge/Cadence-CC0000?style=for-the-badge)
+![Ansys](https://img.shields.io/badge/Ansys-FFB71B?style=for-the-badge)
+![Zynq](https://img.shields.io/badge/Zynq--7000-00599C?style=for-the-badge)
+
+### 🔹 Programming Languages
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white)
+
+### 🔹 Simulation & Verification
+
+![Icarus Verilog](https://img.shields.io/badge/Icarus_Verilog-303030?style=for-the-badge)
+![GTKWave](https://img.shields.io/badge/GTKWave-1565C0?style=for-the-badge)
+![Testbench](https://img.shields.io/badge/Testbench_Development-008577?style=for-the-badge)
+![Gate Level](https://img.shields.io/badge/Gate--Level_Netlist-6A1B9A?style=for-the-badge)
+
+### 🔹 Machine Learning & Data Analysis
+
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge)
+
+---
+
+## 🚀 Featured Projects
+
+### 1. ML-Based Predictive Motor Fault Detection with Automatic Hardware Protection
+- Developed and compared five ML classifiers using the AI4I 2020 dataset.
+- Implemented a quantized MLP neural network using Vitis HLS.
+- Designed a pipelined AXI4-Lite hardware accelerator.
+- Implemented a Verilog-based programmable majority-vote trip latch.
+- Deployed and tested the accelerator on Zynq-7000 SoC FPGA.
+
+**Technologies:** Python, Scikit-learn, Vitis HLS, Verilog, Vivado, C, Zynq-7000.
+
+### 2. AXI4-Lite Protocol-Based Register Interface Design & Verification
+- Designed an AXI4-Lite slave interface implementing all five channels.
+- Developed a memory-mapped register bank with read/write functionality.
+- Implemented byte-level write strobes and address validation.
+- Created self-checking and randomized testbenches.
+- Achieved 75 passing test cases with zero failures.
+
+**Technologies:** Verilog HDL, Icarus Verilog, GTKWave.
+
+### 3. 8-Bit Magnitude Comparator (RTL + FPGA Implementation)
+- Designed an 8-bit magnitude comparator using Verilog HDL.
+- Implemented functional verification through testbench development.
+- Performed synthesis and Static Timing Analysis using Vivado.
+- Validated the design on Zynq-7000 FPGA.
+
+**Technologies:** Verilog HDL, Xilinx Vivado, Zynq-7000.
+
+---
+
+## 🎓 Education
+
+**Indian Institute of Information Technology, Manipur**
+
+B.Tech – Electronics and Communication Engineering
+
+CPI: 8.87/10 | 2023–2027
+
+---
+
+## 🏅 Certifications & Achievements
+
+- NPTEL – Machine Learning, IIT Kharagpur (Top 2%).
+- NPTEL – Computer Architecture, IIT Kharagpur (Top 2%).
+- Advanced C++ Programming – IIT Bombay Spoken Tutorial.
+- Indian Space Lab – Technical Training Internship.
+- Control & Instrumentation Internship – Kalisindh Thermal Power Plant.
+
+---
+
+## 🌐 Connect With Me
+
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/itz_abhi_choudhary_rj10)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abhishek-choudhary-5b27022a5)
+[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhichoudhary7665@gmail.com)
+
+---
+
+## 📊 GitHub Statistics
+
+![](https://github-readme-stats.shion.dev/api?username=Abhi7665&theme=dark&hide_border=false&include_all_commits=true&count_private=false)
+
+![](https://streak-stats.demolab.com/?user=Abhi7665&theme=dark&hide_border=false)
+
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Abhi7665&theme=dark&hide_border=false&layout=compact)
+
+---
+
+## 🏆 GitHub Trophies
+
+![](https://github-profile-trophy.vercel.app/?username=Abhi7665&theme=radical&no-frame=true&no-bg=true&margin-w=4)
+
+---
+
+### 👀 Profile Visitors
+
+![](https://komarev.com/ghpvc/?username=Abhi7665&icon=0&color=0)
